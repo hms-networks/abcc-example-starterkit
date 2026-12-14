@@ -96,7 +96,11 @@ BOOL8 ABCC_CbfApplicationObjHWConfAddress_Get( void )
       (ABCC_API_SetAddress()), even if currently configured by software.
       Otherwise FALSE to indicate that network address is not configurable in
       hardware. */
-   return( (BOOL8)ABCC_API_IP_BY_SWITCH_ENABLED );
+#if ABCC_API_IP_BY_SWITCH_ENABLED
+    return(TRUE);
+#else
+   return(FALSE);
+#endif
 }
 
 UINT16 ABCC_CbfEthernetIpObjDeviceType_Get( void )
