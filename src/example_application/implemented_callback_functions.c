@@ -8,9 +8,6 @@
 ********************************************************************************
 */
 
-#include "abcc_types.h"
-#include "abcc_api_command_handler_lookup.h"
-#include "abcc_log.h"
 #include "abcc_api.h"
 #include "implemented_callback_functions.h"
 
