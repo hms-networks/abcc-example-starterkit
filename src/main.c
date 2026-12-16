@@ -91,8 +91,8 @@ static void SetNetworkAddress( void )
 
 /*------------------------------------------------------------------------------
 ** SetBaudrate()
-** Provides baud rate to the API. The value isfrom the
-** application APPL_CbfGetBaudrate().
+** Provides the baud rate to the API. The value is requested from the
+** application by APPL_CbfGetBaudrate().
 **------------------------------------------------------------------------------
 ** Arguments:
 **    fSetBaudRate - TRUE: request and provide the baud rate
